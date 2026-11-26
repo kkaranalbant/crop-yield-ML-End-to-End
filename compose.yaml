@@ -1,0 +1,31 @@
+services:
+  tracking:
+    image: ghcr.io/mlflow/mlflow:v3.9.0
+    command:
+      - mlflow
+      - server
+      - --host
+      - 0.0.0.0
+      - --backend-store-uri
+      - sqlite:////state/mlflow.db
+      - --artifacts-destination
+      - /state/artifacts
+      - --allowed-hosts
+      - localhost:5000,127.0.0.1:5000,tracking:5000
+    ports:
+      - "127.0.0.1:5000:5000"
+    volumes:
+      - tracking-data:/state
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:5000/health', timeout=3)"]
+      interval: 5s
+      timeout: 4s
+      retries: 20
+  app:
+    build: .
+    volumes:
+      - ./data:/app/data
+      - ./models:/app/models
+
+volumes:
+  tracking-data:

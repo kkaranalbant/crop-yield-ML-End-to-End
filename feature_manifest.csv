@@ -1,0 +1,34 @@
+Feature_Group,Feature
+Historical Rice,crop_prev_year_rice_area
+Historical Rice,crop_prev_year_rice_production
+Historical Rice,crop_prev_year_rice_yield
+Historical Climate,climate_prev_year_annual_precipitation
+Historical Climate,climate_prev_year_annual_evapotranspiration
+Historical Climate,climate_prev_year_mean_monthly_max_temperature
+Historical Climate,climate_prev_year_mean_monthly_min_temperature
+Historical Fertilizer,fertilizer_prev_year_TOTAL PER HA OF NCA (Kg per ha)
+Historical Irrigation,irrigation_prev_year_CANALS AREA (1000 ha)
+Historical Irrigation,irrigation_prev_year_TANKS AREA (1000 ha)
+Historical Irrigation,irrigation_prev_year_TUBE WELLS AREA (1000 ha)
+Historical Irrigation,irrigation_prev_year_OTHER WELLS AREA (1000 ha)
+Historical Irrigation,irrigation_prev_year_TOTAL WELLS AREA (1000 ha)
+Historical Irrigation,irrigation_prev_year_OTHER SOURCES AREA (1000 ha)
+Historical Irrigation,irrigation_prev_year_NET AREA (1000 ha)
+Historical Irrigation,irrigation_prev_year_GROSS AREA (1000 ha)
+Historical Prices,price_prev_year_RICE HARVEST PRICE (Rs per Quintal)
+Historical Prices,price_prev_year_PADDY HARVEST PRICE (Rs per Quintal)
+Historical Prices,price_prev_year_WHEAT HARVEST PRICE (Rs per Quintal)
+Historical Prices,price_prev_year_SORGHUM HARVEST PRICE (Rs per Quintal)
+Historical Prices,price_prev_year_PEARL MILLET HARVEST PRICE (Rs per Quintal)
+Historical Prices,price_prev_year_MAIZE HARVEST PRICE (Rs per Quintal)
+Historical Prices,price_prev_year_FINGER MILLET HARVEST PRICE (Rs per Quintal)
+Historical Prices,price_prev_year_BARLEY HARVEST PRICE (Rs per Quintal)
+Historical Prices,price_prev_year_CHICKPEA HARVEST PRICE (Rs per Quintal)
+Historical Prices,price_prev_year_PIGEONPEA HARVEST PRICE (Rs per Quintal)
+Historical Prices,price_prev_year_GROUNDNUT HARVEST PRICE (Rs per Quintal)
+Historical Prices,price_prev_year_SEASMUM HARVEST PRICE (Rs per Quintal)
+Historical Prices,price_prev_year_RAPE AND MUSTARD HARVEST PRICE (Rs per Quintal)
+Historical Prices,price_prev_year_CASTOR HARVEST PRICE (Rs per Quintal)
+Historical Prices,price_prev_year_LINSEED HARVEST PRICE (Rs per Quintal)
+Historical Prices,price_prev_year_SUGARCANE GUR HARVEST PRICE (Rs per Quintal)
+Historical Prices,price_prev_year_COTTON KAPAS HARVEST PRICE (Rs per Quintal)
